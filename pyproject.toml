@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dep-drift"
+version = "0.1.0"
+description = "Check pinned dependencies for vulnerabilities and newer releases"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "SimonsonM"}]
+
+[project.scripts]
+dep-drift = "dep_drift.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dep_drift*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"

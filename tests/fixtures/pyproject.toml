@@ -1,0 +1,7 @@
+[project]
+name = "fixture"
+version = "0.1.0"
+dependencies = ["requests[security]==2.19.0; python_version >= '3.11'", "flask>=2"]
+
+[project.optional-dependencies]
+test = ["pytest==8.0.0"]
